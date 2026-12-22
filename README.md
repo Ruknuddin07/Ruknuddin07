@@ -23,12 +23,6 @@ I like projects where I can check the result myself. Did that car cross the line
 - **[PDF search](https://github.com/Ruknuddin07/ai-pdf-document-assistant)** returns a matching passage and page number so you can check the original. Try asking how long an equipment loan lasts.
 - **[Car and bike rental](https://github.com/Ruknuddin07/car-bike-rental)** lets one account list a vehicle and another rent and return it. The tests cover competing renters and attempts to remove an active listing.
 
-### BLACKOUT · NOVA at AITM
-
-I maintain a [fork of BLACKOUT](https://github.com/Ruknuddin07/BLACKOUT_NOVA-AITM), a team game for college events. Teams play short games on their phones until the organiser cuts the power. Then they have to find QR clues around campus and piece together a phone number.
-
-[Original live demo](https://blackout-event.vercel.app/) · [Original project by Jawwad Nagarmat](https://github.com/7awwad/BLACKOUT_NOVA-AITM)
-
 ## Tools I use
 
 <img src="assets/tools.svg" width="100%" alt="Python, OpenCV, scikit-learn, NumPy, Flask and SQLite">

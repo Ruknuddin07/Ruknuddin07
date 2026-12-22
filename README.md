@@ -40,4 +40,4 @@ I also use Git, HTML, CSS and JavaScript. For design work, I use Canva.
 
 After installing each project's dependencies, run `python app.py` to try it. The rental app opens a local server. The six ML demos print their results in the terminal.
 
-**[Connect on LinkedIn](https://www.linkedin.com/in/khuzaimah-ruknuddin-0968512a4)** · [GitHub activity](https://github.com/Ruknuddin07#contributions)
+**[Connect on LinkedIn](https://www.linkedin.com/in/khuzaimah-ruknuddin-0968512a4)** · [GitHub activity](https://github.com/Ruknuddin07#js-contribution-activity-description)

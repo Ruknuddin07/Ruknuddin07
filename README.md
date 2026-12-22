@@ -23,6 +23,12 @@ I like projects where I can check the result myself. Did that car cross the line
 - **[PDF search](https://github.com/Ruknuddin07/ai-pdf-document-assistant)** returns a matching passage and page number so you can check the original. Try asking how long an equipment loan lasts.
 - **[Car and bike rental](https://github.com/Ruknuddin07/car-bike-rental)** lets one account list a vehicle and another rent and return it. The tests cover competing renters and attempts to remove an active listing.
 
+### BLACKOUT · NOVA at AITM
+
+I maintain a [fork of BLACKOUT](https://github.com/Ruknuddin07/BLACKOUT_NOVA-AITM), a team game for college events. Teams play short games on their phones until the organiser cuts the power. Then they have to find QR clues around campus and piece together a phone number.
+
+[Original live demo](https://blackout-event.vercel.app/) · [Original project by Jawwad Nagarmat](https://github.com/7awwad/BLACKOUT_NOVA-AITM)
+
 ## Tools I use
 
 <img src="assets/tools.svg" width="100%" alt="Python, OpenCV, scikit-learn, NumPy, Flask and SQLite">
@@ -38,6 +44,6 @@ I also use Git, HTML, CSS and JavaScript. For design work, I use Canva.
 | [Student performance](https://github.com/Ruknuddin07/student-performance-prediction) | Compare ridge regression with a mean baseline on synthetic scores. |
 | [Headline classification](https://github.com/Ruknuddin07/fake-news-detection) | Inspect a confusion matrix on a small labelled dataset. The demo cannot verify news. |
 
-After installing each project's dependencies, run `python app.py` to try it. The rental app opens a local server. The six ML demos print their results in the terminal.
+For the Python projects, install the dependencies and run `python app.py`. The rental app opens a local server. The six ML demos print their results in the terminal.
 
 **[Connect on LinkedIn](https://www.linkedin.com/in/khuzaimah-ruknuddin-0968512a4)** · [GitHub activity](https://github.com/Ruknuddin07#js-contribution-activity-description)

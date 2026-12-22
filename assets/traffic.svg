@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="319" viewBox="0 0 1200 319" font-family="Arial, Helvetica, sans-serif">
+<defs><clipPath id="a"><rect width="1200" height="319" rx="21"/></clipPath><pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.1" fill="#76e3cd" opacity=".25"/></pattern></defs>
+<g clip-path="url(#a)"><rect width="1200" height="319" fill="#111d39"/><path fill="url(#grid)" d="M655 0h545v319H655Z"/>
+<g transform="translate(938 159) rotate(21)"><rect x="-155" y="-300" width="310" height="600" fill="#273756" stroke="#6385a3" stroke-width="4"/>
+<path d="M0-290V300" stroke="#f4be83" stroke-width="6"/><path d="M-136-300V300M136-300V300" stroke="#bacce1" stroke-width="3"/>
+<path d="M-74-300V300M74-300V300" stroke="#afc1db" stroke-width="3" stroke-dasharray="27 25" opacity=".5"/>
+<g transform="translate(-71 -57) rotate(0)"><rect x="-23" y="-44" width="46" height="88" rx="13" fill="#88eddb"/><path d="M-19-15Q0-25 19-15L15-3H-15ZM-14 19H14L18 28H-18Z" fill="#192144"/><path d="M-17-39h8m18 0h8" stroke="#fff9cb" stroke-width="5"/><path d="M-17 39h8m18 0h8" stroke="#ff7c64" stroke-width="4"/></g><g transform="translate(74 73) rotate(180)"><rect x="-23" y="-44" width="46" height="88" rx="13" fill="#ff986e"/><path d="M-19-15Q0-25 19-15L15-3H-15ZM-14 19H14L18 28H-18Z" fill="#192144"/><path d="M-17-39h8m18 0h8" stroke="#fff9cb" stroke-width="5"/><path d="M-17 39h8m18 0h8" stroke="#ff7c64" stroke-width="4"/></g><g fill="none" stroke="#72ffe2" stroke-width="3"><rect x="-104" y="-111" width="66" height="109"/><path d="M-71 1V87" stroke-dasharray="7 7"/></g>
+<g fill="none" stroke="#ffbb91" stroke-width="3"><rect x="41" y="19" width="66" height="109"/><path d="M74 19V-71" stroke-dasharray="7 7"/></g>
+</g><path stroke="#7ceede" stroke-width="3" stroke-dasharray="12 7" d="M691 159H1183"/><g fill="#7ceede"><circle cx="692" cy="159" r="6"/><circle cx="1181" cy="159" r="6"/></g>
+<text x="47" y="59" font-family="monospace" letter-spacing="3" font-size="21" fill="#86edda">01  /  OPENCV + NUMPY</text>
+<text x="44" y="145" font-weight="bold" font-size="63" letter-spacing="-2" fill="#f4f6ff">Traffic monitoring</text>
+<text x="47" y="196" font-size="28" fill="#ced8f5">Count a crossing once, even with jitter.</text>
+<text x="47" y="270" font-family="monospace" font-size="21" fill="#86edda">FRAME 21 ↑  ·  FRAME 22 ↓</text>
+<g transform="translate(1141 34)" color="#fff"><path d="M0 23L23 0M2 0H23V21" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></g></g>
+</svg>

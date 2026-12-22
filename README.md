@@ -5,7 +5,7 @@
   <a href="https://github.com/Ruknuddin07?tab=repositories"><img src="assets/projects.svg" width="49%" alt="Browse all my GitHub projects"></a>
 </p>
 
-I’m **Khuzaima**, a final-year Computer Science student specialising in AI and Machine Learning at **Anjuman Institute of Technology and Management, Bhatkal**. I’m looking for a software or ML internship in **Bengaluru or remotely**.
+I’m **Khuzaima**, a final-year Computer Science student specialising in AI and Machine Learning at **Anjuman Institute of Technology and Management, Bhatkal**. I’m looking for a software , Web or ML internship in **Bengaluru or remotely**.
 
 I like projects where I can check the result myself. Did that car cross the line twice, or did the camera just shake? Which page of the handbook actually answers my question?
 

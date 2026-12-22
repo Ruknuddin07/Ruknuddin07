@@ -23,6 +23,12 @@ I like projects where I can check the result myself. Did that car cross the line
 - **[PDF search](https://github.com/Ruknuddin07/ai-pdf-document-assistant)** returns a matching passage and page number so you can check the original. Try asking how long an equipment loan lasts.
 - **[Car and bike rental](https://github.com/Ruknuddin07/car-bike-rental)** lets one account list a vehicle and another rent and return it. The tests cover competing renters and attempts to remove an active listing.
 
+<a href="https://ruknuddin07.github.io/BLACKOUT-NOVA/"><img src="assets/blackout.svg" width="100%" alt="Play BLACKOUT · The Final Protocol"></a>
+
+**[BLACKOUT · The Final Protocol](https://github.com/Ruknuddin07/BLACKOUT-NOVA)** is a shared-screen game for NOVA at AITM. Up to 14 teams repeat a light sequence, visit campus checkpoints and solve a suspect puzzle. The scoreboard saves progress in the browser.
+
+[Play the game](https://ruknuddin07.github.io/BLACKOUT-NOVA/) · [View the code](https://github.com/Ruknuddin07/BLACKOUT-NOVA)
+
 ## Tools I use
 
 <img src="assets/tools.svg" width="100%" alt="Python, OpenCV, scikit-learn, NumPy, Flask and SQLite">

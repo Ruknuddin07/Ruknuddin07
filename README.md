@@ -5,9 +5,13 @@
   <a href="https://github.com/Ruknuddin07?tab=repositories"><img src="assets/projects.svg" width="49%" alt="Browse all my GitHub projects"></a>
 </p>
 
-I’m **Khuzaima**, a final-year Computer Science student specialising in AI and Machine Learning at **Anjuman Institute of Technology and Management, Bhatkal**. I’m looking for a software , Web or ML internship in **Bengaluru or remotely**.
+## About me
 
-I like projects where I can check the result myself. Did that car cross the line twice, or did the camera just shake? Which page of the handbook actually answers my question?
+I’m **Khuzaimah Ruknuddin**, a Computer Science and Engineering student specialising in Artificial Intelligence and Machine Learning at Anjuman Institute of Technology and Management, Bhatkal.
+
+I enjoy working on web applications and computer vision projects. I learn best by building something and asking questions along the way. When I built a [traffic counter with OpenCV](https://github.com/Ruknuddin07/intelligent-traffic-monitoring), I had to figure out how to count a vehicle just once even if it moved back and forth near the line. I like testing small changes and seeing the difference they make.
+
+I’m currently building my skills in **Python, machine learning and backend development with Flask and SQL**. I also enjoy graphic design, especially creating posters for college events. I’m looking for an **internship in Bengaluru or a remote role** where I can learn from other developers and contribute to software people use.
 
 ## Selected projects
 

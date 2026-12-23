@@ -35,7 +35,9 @@
 <g font-family="Consolas, monospace" font-size="18" letter-spacing="2">
 <circle cx="65" cy="58" r="6" fill="#68f4ce"/><text x="84" y="64" fill="#8df6df">OPEN TO INTERNSHIPS</text>
 <text x="60" y="369" fill="#9daecd">BHATKAL, INDIA  /  @RUKNUDDIN07</text></g>
-<g font-weight="700" letter-spacing="-4" font-size="99"><text x="54" y="166" fill="#f7f8ff">Khuzaima</text><text x="54" y="257" fill="#f7f8ff">Ruknuddin<tspan fill="#ff946e">.</tspan></text></g>
-<text x="59" y="312" font-size="29" fill="#a9dbff">Machine learning &amp; software development</text>
+<g font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-weight="700" letter-spacing="-3">
+<text x="54" y="163" font-size="96" font-style="italic" fill="#f7f8ff">Khuzaima</text>
+<text x="54" y="257" font-size="90" fill="#f7f8ff">Ruknuddin<tspan fill="#ff946e">.</tspan></text></g>
+<text x="59" y="312" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="29" font-style="italic" fill="#a9dbff">Machine learning &amp; software development</text>
 </g>
 </svg>

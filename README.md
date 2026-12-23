@@ -6,12 +6,14 @@
 </p>
 
 ## About me
+https://github.com/Ruknuddin07#whoami
+🎓I’m **Khuzaimah Ruknuddin**, a Computer Science and Engineering student specialising in Artificial Intelligence and Machine Learning at Anjuman Institute of Technology and Management, Bhatkal.
 
-I’m **Khuzaimah Ruknuddin**, a Computer Science and Engineering student specialising in Artificial Intelligence and Machine Learning at Anjuman Institute of Technology and Management, Bhatkal.
+I enjoy working on web applications and computer vision projects. I learn best by building something and asking questions along the way. When I built a traffic counter with OpenCV, I had to figure out how to count a vehicle just once even if it moved back and forth near the line. I like testing small changes and seeing the difference they make.
 
-I enjoy working on web applications and computer vision projects. I learn best by building something and asking questions along the way. When I built a [traffic counter with OpenCV](https://github.com/Ruknuddin07/intelligent-traffic-monitoring), I had to figure out how to count a vehicle just once even if it moved back and forth near the line. I like testing small changes and seeing the difference they make.
+I’m currently building my skills in Python, machine learning and backend development with Flask and SQL. I also enjoy graphic design, especially creating posters for college events. 
 
-I’m currently building my skills in **Python, machine learning and backend development with Flask and SQL**. I also enjoy graphic design, especially creating posters for college events. I’m looking for an **internship in Bengaluru or a remote role** where I can learn from other developers and contribute to software people use.
+💼I’m looking for an internship in Bengaluru or a remote role where I can learn from other developers and contribute to software people use.
 
 ## Selected projects
 

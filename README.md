@@ -5,7 +5,7 @@
   <a href="https://github.com/Ruknuddin07?tab=repositories"><img src="assets/projects.svg" width="49%" alt="Browse all my GitHub projects"></a>
 </p>
 
-## https://github.com/Ruknuddin07#whoami
+https://github.com/Ruknuddin07 ##whoami
 🎓I’m **Khuzaimah Ruknuddin**, a Computer Science and Engineering student specialising in Artificial Intelligence and Machine Learning at Anjuman Institute of Technology and Management, Bhatkal.
 
 I enjoy working on web applications and computer vision projects. I learn best by building something and asking questions along the way. When I built a traffic counter with OpenCV, I had to figure out how to count a vehicle just once even if it moved back and forth near the line. I like testing small changes and seeing the difference they make.

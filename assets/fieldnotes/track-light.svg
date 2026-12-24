@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="328" viewBox="0 0 1120 328" role="img" aria-labelledby="title desc">
+<title id="title">Khuzaima Ruknuddin · Bhatkal, India</title>
+<desc id="desc">A FlowLens test plots the vertical position of one track every 80 milliseconds. Eight samples yield a single downward crossing at sample seven.</desc>
+<style>
+text{fill:#142239;font-family:Consolas,'Liberation Mono',monospace}
+.meta{font-size:18px;letter-spacing:1.9px;fill:#465973}
+.name{font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:82px;letter-spacing:-4px}
+.tint{fill:#006b65}
+.warm{fill:#c33e21}
+@media (prefers-reduced-motion:no-preference){
+.pulse{transform-origin:982px 221px;animation:echo 2.4s ease-out 2}
+@keyframes echo{0%{opacity:.9;transform:scale(.6)}100%{opacity:0;transform:scale(1.8)}}
+}
+</style>
+<rect width="1120" height="328" rx="18" fill="#f5f0e4"/>
+<g class="meta">
+<path d="M46 38h23m-11.5-11.5v23M50 30l16 16m0-16L50 46" stroke="#c33e21" stroke-width="3.5"/>
+<text x="86" y="45" class="meta">BHATKAL, INDIA</text>
+</g>
+<text x="39" y="145" textLength="413" lengthAdjust="spacingAndGlyphs" class="name">Khuzaima</text>
+<text x="39" y="229" textLength="449" lengthAdjust="spacingAndGlyphs" class="name tint" font-style="italic">Ruknuddin</text>
+<text x="46" y="292" class="meta" style="letter-spacing:1px">COMPUTER VISION + BACKEND</text>
+<path d="M534 30V298" stroke="#465973" opacity=".32"/>
+<text x="579" y="45" class="meta">FLOWLENS</text>
+<text x="1075" y="45" text-anchor="end" class="meta" style="letter-spacing:1px">TRACK 01</text>
+<g stroke="#465973" opacity=".19"><path d="M579 61V252"/><path d="M641 61V252"/><path d="M703 61V252"/><path d="M765 61V252"/><path d="M827 61V252"/><path d="M889 61V252"/><path d="M951 61V252"/><path d="M1013 61V252"/><path d="M1075 61V252"/><path d="M579 68H1075"/><path d="M579 98H1075"/><path d="M579 128H1075"/><path d="M579 158H1075"/><path d="M579 188H1075"/><path d="M579 218H1075"/><path d="M579 248H1075"/></g>
+<rect x="579" y="149" width="496" height="54" fill="#006b65" opacity=".105"/>
+<path d="M579 176H1075" stroke="#465973" stroke-width="2" stroke-dasharray="7 7"/>
+<path d="M610 86L672 167L734 194L796 185L858 140L920 176L982 221L1044 131" fill="none" stroke="#006b65" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="610" cy="86" r="6" fill="#006b65" stroke="#f5f0e4" stroke-width="3"/><circle cx="672" cy="167" r="6" fill="#006b65" stroke="#f5f0e4" stroke-width="3"/><circle cx="734" cy="194" r="6" fill="#006b65" stroke="#f5f0e4" stroke-width="3"/><circle cx="796" cy="185" r="6" fill="#006b65" stroke="#f5f0e4" stroke-width="3"/><circle cx="858" cy="140" r="6" fill="#006b65" stroke="#f5f0e4" stroke-width="3"/><circle cx="920" cy="176" r="6" fill="#006b65" stroke="#f5f0e4" stroke-width="3"/><circle cx="982" cy="221" r="9" fill="#c33e21" stroke="#f5f0e4" stroke-width="3"/><circle cx="1044" cy="131" r="6" fill="#006b65" stroke="#f5f0e4" stroke-width="3"/>
+<circle cx="982" cy="221" r="16" stroke="#c33e21" fill="none" stroke-width="2"/>
+<circle class="pulse" cx="982" cy="221" r="16" stroke="#c33e21" fill="none" stroke-width="2" opacity="0"/>
+<text x="579" y="292" class="meta" style="letter-spacing:1px">8 SAMPLES</text>
+<text x="1075" y="292" class="meta warm" text-anchor="end" style="font-weight:700;letter-spacing:1px">1 CROSSING ↓</text>
+</svg>

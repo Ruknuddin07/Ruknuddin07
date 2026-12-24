@@ -1,52 +1,79 @@
-<img src="assets/neon/identity.jpg" width="100%" alt="Khuzaima Ruknuddin — AI, machine learning and software development">
+<a href="https://github.com/Ruknuddin07/intelligent-traffic-monitoring/blob/main/test_monitor.cjs#L17-L21">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/fieldnotes/track-dark.svg">
+    <img width="100%" src="assets/fieldnotes/track-light.svg" alt="Khuzaima Ruknuddin, Bhatkal, India. A FlowLens test plots eight positions and counts one crossing. Open the test.">
+  </picture>
+</a>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/khuzaimah-ruknuddin-0968512a4"><img src="assets/neon/connect.svg" width="49%" alt="Connect on LinkedIn"></a>
-  <a href="https://github.com/Ruknuddin07?tab=repositories"><img src="assets/neon/browse.svg" width="49%" alt="Browse all repositories"></a>
-</p>
+I’m **Khuzaima Ruknuddin**, a final-year Computer Science student at Anjuman Institute of Technology and Management in Bhatkal. I specialise in AI and machine learning. Most of my code here is Python and JavaScript.
 
-I’m **Khuzaima Ruknuddin**, a Computer Science and Engineering student specialising in **AI and Machine Learning** at Anjuman Institute of Technology and Management, Bhatkal.
+I’m looking for a **backend or computer vision internship** in Bengaluru or remotely. I graduate in 2027.
 
-I build computer vision tools and web apps. When I’m away from the code, I design posters for college events.
+[Email me](mailto:krgraphics07@gmail.com) · [LinkedIn](https://www.linkedin.com/in/khuzaimah-ruknuddin-0968512a4) · [All repositories](https://github.com/Ruknuddin07?tab=repositories)
 
-**Open to internships** in Bengaluru or remote, especially in applied AI and backend development.
+## Two problems I’ve been working on
 
-<img src="assets/neon/featured.svg" width="100%" alt="01 — Featured projects">
+### [FlowLens](https://github.com/Ruknuddin07/intelligent-traffic-monitoring) · Counting traffic
 
-<p align="center">
-  <a href="https://ruknuddin07.github.io/intelligent-traffic-monitoring/"><img src="assets/neon/flowlens.jpg" width="49%" alt="Open FlowLens, a live traffic crossing monitor"></a>
-  <a href="https://ruknuddin07.github.io/car-bike-rental/"><img src="assets/neon/roadbook.jpg" width="49%" alt="Open Roadbook, a car and bike rental demo"></a>
-</p>
+The chart up top comes from a test I wrote for FlowLens. One vehicle moves back and forth across a line. The orange dot marks the only crossing I want to count.
 
-### FlowLens · Computer vision
+I left a narrow buffer around the line. When a track makes it all the way across, I mark its ID as counted. The browser version detects motion, so even a moving shadow can fool it.
 
-How do you count a car just once when it moves back and forth across a line? FlowLens gives each track an ID and counts it once, after it clears a narrow buffer around the line. Try **Change source → Run test clip** to see one crossing in each direction.
+[Open the monitor](https://ruknuddin07.github.io/intelligent-traffic-monitoring/) · [Read the tracker](https://github.com/Ruknuddin07/intelligent-traffic-monitoring/blob/main/docs/engine.js#L4-L44) · [OpenCV version](https://github.com/Ruknuddin07/intelligent-traffic-monitoring/blob/main/app.py)
 
-[Open monitor](https://ruknuddin07.github.io/intelligent-traffic-monitoring/) · [Analytics](https://ruknuddin07.github.io/intelligent-traffic-monitoring/#analytics) · [Source code](https://github.com/Ruknuddin07/intelligent-traffic-monitoring)
+<details>
+<summary>Why the seventh dot counts</summary>
 
-### Roadbook · Full-stack development
+The [test](https://github.com/Ruknuddin07/intelligent-traffic-monitoring/blob/main/test_monitor.cjs#L17-L21) feeds the tracker a position every 80 milliseconds. In image coordinates, larger numbers are lower down.
 
-What if two people book the same bike at the same time? In the Flask app, SQLite reserves each vehicle by city and day. If any day is taken, the whole booking rolls back. In the browser demo, book a bike for tomorrow, simulate a payment and cancel to see the refund.
+| Sample | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Vertical position | 80 | 89 | 92 | 91 | 86 | 90 | **95** | 85 |
 
-[Book a ride](https://ruknuddin07.github.io/car-bike-rental/) · [Dashboard](https://ruknuddin07.github.io/car-bike-rental/#dashboard) · [Payment history](https://ruknuddin07.github.io/car-bike-rental/#payments) · [Source code](https://github.com/Ruknuddin07/car-bike-rental)
+The line is at 90. Positions from 87 through 93 are inside the shaded band. Sample seven is the first one below the band. Sample eight comes back up with the same ID, so the total stays at one.
 
-<img src="assets/neon/lab.svg" width="100%" alt="02 — More projects">
+To see two different tracks, open the demo and choose **Change source → Run test clip**. You should get one crossing in each direction.
 
-| Live demo | What to try | Source |
+</details>
+
+### [Roadbook](https://github.com/Ruknuddin07/car-bike-rental) · Car and bike rentals
+
+If I book a bike for three days, someone else should be able to pick it up on my return date. A day earlier and we’ve got a problem.
+
+In the Flask app, I reserve a row in SQLite for each rental day. The city, vehicle and date together have to be unique. If even one day is taken, the entire booking rolls back.
+
+[Try a booking](https://ruknuddin07.github.io/car-bike-rental/) · [Payment history](https://ruknuddin07.github.io/car-bike-rental/#payments) · [Reservation code](https://github.com/Ruknuddin07/car-bike-rental/blob/main/reservations.py#L93-L108)
+
+<details>
+<summary>What I check with two renter accounts</summary>
+
+The [booking test](https://github.com/Ruknuddin07/car-bike-rental/blob/main/test_reservations.py#L50-L63) starts with a three-day rental in Bengaluru. Here’s what happens when the second renter tries the same bike.
+
+| Second request | Result |
+| --- | --- |
+| Overlap by one day | Rejected. No partial booking. |
+| Pick up on the first renter’s return date | Accepted. |
+| Cancel the first renter’s booking | Rejected. Only the owner can cancel. |
+| Book the original dates after the owner cancels | Accepted. |
+
+The public demo runs in one browser and simulates payments. Try renting the Classic 350 for three days, then cancel before pickup. The payment and refund both stay in the history, and the balance goes back to ₹0.
+
+</details>
+
+## Around campus
+
+I design posters for college events. For **[BLACKOUT](https://github.com/Ruknuddin07/BLACKOUT-NOVA)**, I also helped plan a campus mystery for 14 teams. One clue was half a torn banknote. Teams had to find the person carrying the matching half.
+
+[Play the browser game](https://ruknuddin07.github.io/BLACKOUT-NOVA/)
+
+## Smaller projects
+
+| Demo | A question to try | Code |
 | --- | --- | --- |
-| [PDF assistant](https://ruknuddin07.github.io/ai-pdf-document-assistant/) | Find the equipment loan period and check the passage on page 2. | [Code](https://github.com/Ruknuddin07/ai-pdf-document-assistant) |
-| [Movie recommendations](https://ruknuddin07.github.io/movie-recommendation-system/) | See why *Station Echo* ranks first for *Orbit Rescue*. | [Code](https://github.com/Ruknuddin07/movie-recommendation-system) |
-| [Résumé matcher](https://ruknuddin07.github.io/ai-resume-job-matcher/) | Compare job rankings with the skills found in a sample résumé. | [Code](https://github.com/Ruknuddin07/ai-resume-job-matcher) |
-| [Student scores](https://ruknuddin07.github.io/student-performance-prediction/) | Compare ridge regression with a simple average on synthetic data. | [Code](https://github.com/Ruknuddin07/student-performance-prediction) |
-| [Headline classifier](https://ruknuddin07.github.io/fake-news-detection/) | Check the confusion matrix on a small labelled dataset. | [Code](https://github.com/Ruknuddin07/fake-news-detection) |
-| [BLACKOUT](https://ruknuddin07.github.io/BLACKOUT-NOVA/) | Run a memory game and campus mystery for up to 14 teams. | [Code](https://github.com/Ruknuddin07/BLACKOUT-NOVA) |
+| [PDF search](https://ruknuddin07.github.io/ai-pdf-document-assistant/) | How long can I borrow lab equipment? Check the answer on page 2. | [PyMuPDF](https://github.com/Ruknuddin07/ai-pdf-document-assistant) |
+| [Movie recommendations](https://ruknuddin07.github.io/movie-recommendation-system/) | Why does *Station Echo* come up first for *Orbit Rescue*? | [Ranking](https://github.com/Ruknuddin07/movie-recommendation-system) |
+| [Résumé matcher](https://ruknuddin07.github.io/ai-resume-job-matcher/) | Which skills did the matcher find in the sample résumé? | [Text matching](https://github.com/Ruknuddin07/ai-resume-job-matcher) |
+| [Student scores](https://ruknuddin07.github.io/student-performance-prediction/) | Does regression beat the average on this synthetic data? | [Model](https://github.com/Ruknuddin07/student-performance-prediction) |
+| [Headline classifier](https://ruknuddin07.github.io/fake-news-detection/) | Which examples did the classifier get wrong? | [Evaluation](https://github.com/Ruknuddin07/fake-news-detection) |
 
-<img src="assets/neon/tools.svg" width="100%" alt="03 — Toolkit">
-
-**AI & vision**　 `Python` `OpenCV` `NumPy` `scikit-learn` `PyMuPDF`  
-**Web & data**　 `Flask` `SQLAlchemy` `SQLite` `JavaScript` `HTML` `CSS`  
-**Design & workflow**　 `Canva` `Git` `GitHub`
-
----
-
-**[Connect on LinkedIn](https://www.linkedin.com/in/khuzaimah-ruknuddin-0968512a4)** · [GitHub activity](https://github.com/Ruknuddin07#js-contribution-activity-description)
+**Tools I use** · Python, OpenCV, NumPy, scikit-learn, Flask, SQLAlchemy, SQLite, JavaScript, HTML, CSS, Git and Canva.

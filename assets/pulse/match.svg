@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 202" width="600" height="202" role="img">
+<title>CV MATCH · JOB MATCHING</title>
+<style>
+text{font-family:Consolas,'Liberation Mono',monospace}
+.title{font-family:Arial,Helvetica,sans-serif;font-weight:900;font-style:italic;letter-spacing:-1px}
+.tag{letter-spacing:2px;font-weight:700}
+@keyframes light{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes crawl{to{stroke-dashoffset:-120}}
+@media (prefers-reduced-motion:no-preference){
+.light{animation:light 3s ease-in-out infinite}
+.crawl{animation:crawl 6s linear infinite}
+
+}
+</style>
+<defs>
+<pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#62ffc0" opacity=".1"/></pattern>
+<radialGradient id="haze" cx="80%" cy="42%" r="70%"><stop stop-color="#62ffc0" stop-opacity=".13"/><stop offset="1" stop-color="#62ffc0" stop-opacity="0"/></radialGradient>
+<pattern id="stripe" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><rect width="4" height="12" fill="#62ffc0" opacity=".6"/></pattern>
+</defs>
+<path d="M0 0H578L600 22V202H22L0 180Z" fill="#050911"/>
+<rect x="12" y="12" width="576" height="178" fill="url(#haze)"/>
+<rect x="12" y="12" width="576" height="178" fill="url(#grid)"/>
+<path d="M1 28V1H577L599 23V201H23L1 179Z" stroke="#62ffc0" stroke-opacity=".45" stroke-width="2" fill="none"/>
+<text x="28" y="45" font-size="21" fill="#62ffc0" class="tag" >06 / JOB MATCHING</text><text x="26" y="112" font-size="46" fill="#F2F8FF" class="title" >CV MATCH</text><path d="M30 163H54M43 152L54 163L43 174" stroke="#62ffc0" stroke-width="3" fill="none" /><text x="70" y="171" font-size="23" fill="#62ffc0" class="tag" >OPEN DEMO</text><rect x="296" y="153" width="55" height="19" fill="url(#stripe)" /><path d="M421 44C480 44 470 82 532 82" stroke="#62ffc0" stroke-width="3" fill="none" stroke-dasharray="7 5" class="crawl" opacity=".8"/><rect x="398" y="34" width="28" height="19" fill="#62ffc0" rx="3"/><circle cx="540" cy="44" r="11" fill="#F2F8FF" /><path d="M421 82C480 82 470 158 532 158" stroke="#62ffc0" stroke-width="3" fill="none" stroke-dasharray="7 5" class="crawl" opacity=".8"/><rect x="398" y="72" width="28" height="19" fill="#62ffc0" rx="3"/><circle cx="540" cy="82" r="11" fill="#F2F8FF" /><path d="M421 120C480 120 470 44 532 44" stroke="#62ffc0" stroke-width="3" fill="none" stroke-dasharray="7 5" class="crawl" opacity=".8"/><rect x="398" y="110" width="28" height="19" fill="#62ffc0" rx="3"/><circle cx="540" cy="120" r="11" fill="#F2F8FF" /><path d="M421 158C480 158 470 120 532 120" stroke="#62ffc0" stroke-width="3" fill="none" stroke-dasharray="7 5" class="crawl" opacity=".8"/><rect x="398" y="148" width="28" height="19" fill="#62ffc0" rx="3"/><circle cx="540" cy="158" r="11" fill="#F2F8FF" />
+</svg>

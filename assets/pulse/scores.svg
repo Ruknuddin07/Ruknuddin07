@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 202" width="600" height="202" role="img">
+<title>STUDENT SCORES · REGRESSION</title>
+<style>
+text{font-family:Consolas,'Liberation Mono',monospace}
+.title{font-family:Arial,Helvetica,sans-serif;font-weight:900;font-style:italic;letter-spacing:-1px}
+.tag{letter-spacing:2px;font-weight:700}
+@keyframes light{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes crawl{to{stroke-dashoffset:-120}}
+@media (prefers-reduced-motion:no-preference){
+.light{animation:light 3s ease-in-out infinite}
+.crawl{animation:crawl 6s linear infinite}
+
+}
+</style>
+<defs>
+<pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#ffce60" opacity=".1"/></pattern>
+<radialGradient id="haze" cx="80%" cy="42%" r="70%"><stop stop-color="#ffce60" stop-opacity=".13"/><stop offset="1" stop-color="#ffce60" stop-opacity="0"/></radialGradient>
+<pattern id="stripe" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><rect width="4" height="12" fill="#ffce60" opacity=".6"/></pattern>
+</defs>
+<path d="M0 0H578L600 22V202H22L0 180Z" fill="#050911"/>
+<rect x="12" y="12" width="576" height="178" fill="url(#haze)"/>
+<rect x="12" y="12" width="576" height="178" fill="url(#grid)"/>
+<path d="M1 28V1H577L599 23V201H23L1 179Z" stroke="#ffce60" stroke-opacity=".45" stroke-width="2" fill="none"/>
+<text x="28" y="45" font-size="21" fill="#ffce60" class="tag" >07 / REGRESSION</text><text x="26" y="112" font-size="36" fill="#F2F8FF" class="title" >STUDENT SCORES</text><path d="M30 163H54M43 152L54 163L43 174" stroke="#ffce60" stroke-width="3" fill="none" /><text x="70" y="171" font-size="23" fill="#ffce60" class="tag" >OPEN DEMO</text><rect x="296" y="153" width="55" height="19" fill="url(#stripe)" /><path d="M408 32v124h144" stroke="#ffce60" stroke-width="3" fill="none" /><path d="M415 144L549 43" stroke="#ffce60" stroke-width="4" fill="none" /><circle cx="421" cy="123" r="6" fill="#F2F8FF" /><circle cx="433" cy="149" r="6" fill="#F2F8FF" /><circle cx="451" cy="101" r="6" fill="#F2F8FF" /><circle cx="464" cy="121" r="6" fill="#F2F8FF" /><circle cx="476" cy="82" r="6" fill="#F2F8FF" /><circle cx="487" cy="112" r="6" fill="#F2F8FF" /><circle cx="506" cy="67" r="6" fill="#F2F8FF" /><circle cx="523" cy="76" r="6" fill="#F2F8FF" /><circle cx="542" cy="34" r="6" fill="#F2F8FF" /><path d="M410 95H550" stroke="#ffce60" stroke-width="2" fill="none" stroke-dasharray="6 6" class="crawl"/>
+</svg>

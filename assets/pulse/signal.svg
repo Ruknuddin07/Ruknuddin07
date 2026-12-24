@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 80" width="1160" height="80" role="img">
+<title>Open to internships in Bengaluru or remote</title>
+<style>
+text{font-family:Consolas,'Liberation Mono',monospace}
+.title{font-family:Arial,Helvetica,sans-serif;font-weight:900;font-style:italic;letter-spacing:-1px}
+.tag{letter-spacing:2px;font-weight:700}
+@keyframes light{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes crawl{to{stroke-dashoffset:-120}}
+@media (prefers-reduced-motion:no-preference){
+.light{animation:light 3s ease-in-out infinite}
+.crawl{animation:crawl 6s linear infinite}
+
+}
+</style>
+<defs>
+<pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#62ffc0" opacity=".1"/></pattern>
+<radialGradient id="haze" cx="80%" cy="42%" r="70%"><stop stop-color="#62ffc0" stop-opacity=".13"/><stop offset="1" stop-color="#62ffc0" stop-opacity="0"/></radialGradient>
+<pattern id="stripe" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><rect width="4" height="12" fill="#62ffc0" opacity=".6"/></pattern>
+</defs>
+<path d="M0 0H1138L1160 22V80H22L0 58Z" fill="#050911"/>
+<rect x="12" y="12" width="1136" height="56" fill="url(#haze)"/>
+<rect x="12" y="12" width="1136" height="56" fill="url(#grid)"/>
+<path d="M1 28V1H1137L1159 23V79H23L1 57Z" stroke="#62ffc0" stroke-opacity=".45" stroke-width="2" fill="none"/>
+<circle cx="38" cy="40" r="17" fill="#62ffc0" opacity=".25" class="light"/><circle cx="38" cy="40" r="7" fill="#62ffc0" /><text x="74" y="50" font-size="28" fill="#62ffc0" class="tag" >OPEN TO INTERNSHIPS</text><path d="M453 40H514L527 25L543 58L561 17L575 40H631" stroke="#62ffc0" stroke-width="3" fill="none" /><text x="676" y="50" font-size="28" fill="#F2F8FF" class="tag" >BENGALURU / REMOTE</text><rect x="1033" y="48" width="7" height="6" fill="#62ffc0" opacity="0.25"/><rect x="1045" y="45" width="7" height="9" fill="#62ffc0" opacity="0.35"/><rect x="1057" y="42" width="7" height="12" fill="#62ffc0" opacity="0.45"/><rect x="1069" y="39" width="7" height="15" fill="#62ffc0" opacity="0.55"/><rect x="1081" y="36" width="7" height="18" fill="#62ffc0" opacity="0.65"/><rect x="1093" y="33" width="7" height="21" fill="#62ffc0" opacity="0.75"/><rect x="1105" y="30" width="7" height="24" fill="#62ffc0" opacity="0.85"/><rect x="1117" y="27" width="7" height="27" fill="#62ffc0" opacity="0.95"/>
+</svg>

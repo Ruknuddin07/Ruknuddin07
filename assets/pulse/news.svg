@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 202" width="600" height="202" role="img">
+<title>HEADLINES · CLASSIFICATION</title>
+<style>
+text{font-family:Consolas,'Liberation Mono',monospace}
+.title{font-family:Arial,Helvetica,sans-serif;font-weight:900;font-style:italic;letter-spacing:-1px}
+.tag{letter-spacing:2px;font-weight:700}
+@keyframes light{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes crawl{to{stroke-dashoffset:-120}}
+@media (prefers-reduced-motion:no-preference){
+.light{animation:light 3s ease-in-out infinite}
+.crawl{animation:crawl 6s linear infinite}
+
+}
+</style>
+<defs>
+<pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#60c2ff" opacity=".1"/></pattern>
+<radialGradient id="haze" cx="80%" cy="42%" r="70%"><stop stop-color="#60c2ff" stop-opacity=".13"/><stop offset="1" stop-color="#60c2ff" stop-opacity="0"/></radialGradient>
+<pattern id="stripe" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><rect width="4" height="12" fill="#60c2ff" opacity=".6"/></pattern>
+</defs>
+<path d="M0 0H578L600 22V202H22L0 180Z" fill="#050911"/>
+<rect x="12" y="12" width="576" height="178" fill="url(#haze)"/>
+<rect x="12" y="12" width="576" height="178" fill="url(#grid)"/>
+<path d="M1 28V1H577L599 23V201H23L1 179Z" stroke="#60c2ff" stroke-opacity=".45" stroke-width="2" fill="none"/>
+<text x="28" y="45" font-size="21" fill="#60c2ff" class="tag" >08 / CLASSIFICATION</text><text x="26" y="112" font-size="46" fill="#F2F8FF" class="title" >HEADLINES</text><path d="M30 163H54M43 152L54 163L43 174" stroke="#60c2ff" stroke-width="3" fill="none" /><text x="70" y="171" font-size="23" fill="#60c2ff" class="tag" >OPEN DEMO</text><rect x="296" y="153" width="55" height="19" fill="url(#stripe)" /><rect x="404" y="34" width="80" height="34" fill="#102a49" stroke="#60c2ff" rx="3" stroke-width="2"/><path d="M418 46h54m-54 10h37" stroke="#60c2ff" stroke-width="3" fill="none" /><rect x="404" y="84" width="80" height="34" fill="#102a49" stroke="#60c2ff" rx="3" stroke-width="2"/><path d="M418 96h54m-54 10h37" stroke="#60c2ff" stroke-width="3" fill="none" /><rect x="404" y="134" width="80" height="34" fill="#102a49" stroke="#60c2ff" rx="3" stroke-width="2"/><path d="M418 146h54m-54 10h37" stroke="#60c2ff" stroke-width="3" fill="none" /><path d="M484 51H502L537 78M484 101H502L537 78M484 151H502L537 141" stroke="#60c2ff" stroke-width="3" fill="none" /><circle cx="539" cy="78" r="15" fill="#60c2ff" class="light"/><circle cx="539" cy="141" r="15" fill="#ff32af" />
+</svg>

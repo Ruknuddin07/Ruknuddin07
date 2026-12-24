@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 202" width="600" height="202" role="img">
+<title>BLACKOUT · CAMPUS MYSTERY</title>
+<style>
+text{font-family:Consolas,'Liberation Mono',monospace}
+.title{font-family:Arial,Helvetica,sans-serif;font-weight:900;font-style:italic;letter-spacing:-1px}
+.tag{letter-spacing:2px;font-weight:700}
+@keyframes light{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes crawl{to{stroke-dashoffset:-120}}
+@media (prefers-reduced-motion:no-preference){
+.light{animation:light 3s ease-in-out infinite}
+.crawl{animation:crawl 6s linear infinite}
+.radar,.reel{transform-origin:475px 101px;animation:rotation 7s linear infinite}@keyframes rotation{to{transform:rotate(360deg)}}
+}
+</style>
+<defs>
+<pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#ff32af" opacity=".1"/></pattern>
+<radialGradient id="haze" cx="80%" cy="42%" r="70%"><stop stop-color="#ff32af" stop-opacity=".13"/><stop offset="1" stop-color="#ff32af" stop-opacity="0"/></radialGradient>
+<pattern id="stripe" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><rect width="4" height="12" fill="#ff32af" opacity=".6"/></pattern>
+</defs>
+<path d="M0 0H578L600 22V202H22L0 180Z" fill="#050911"/>
+<rect x="12" y="12" width="576" height="178" fill="url(#haze)"/>
+<rect x="12" y="12" width="576" height="178" fill="url(#grid)"/>
+<path d="M1 28V1H577L599 23V201H23L1 179Z" stroke="#ff32af" stroke-opacity=".45" stroke-width="2" fill="none"/>
+<text x="28" y="45" font-size="21" fill="#ff32af" class="tag" >03 / CAMPUS MYSTERY</text><text x="26" y="112" font-size="46" fill="#F2F8FF" class="title" >BLACKOUT</text><path d="M30 163H54M43 152L54 163L43 174" stroke="#ff32af" stroke-width="3" fill="none" /><text x="70" y="171" font-size="23" fill="#ff32af" class="tag" >OPEN DEMO</text><rect x="296" y="153" width="55" height="19" fill="url(#stripe)" /><circle cx="475" cy="101" r="26" fill="none" stroke="#ff32af" stroke-width="2" opacity=".6"/><circle cx="475" cy="101" r="51" fill="none" stroke="#ff32af" stroke-width="2" opacity=".6"/><circle cx="475" cy="101" r="76" fill="none" stroke="#ff32af" stroke-width="2" opacity=".6"/><path d="M389 101H561M475 15V187" stroke="#ff32af" stroke-width="1.5" fill="none" /><g class="radar"><path d="M475 101L551 101" stroke="#F2F8FF" stroke-width="3" fill="none" /><path d="M475 101L529 47A76 76 0 0 1 551 101Z" fill="#ff32af" opacity=".28"/></g><circle cx="490" cy="73" r="10" fill="#ff32af" opacity=".3" class="light"/><circle cx="490" cy="73" r="4" fill="#F2F8FF" /><circle cx="441" cy="116" r="10" fill="#ff32af" opacity=".3" class="light"/><circle cx="441" cy="116" r="4" fill="#F2F8FF" /><circle cx="511" cy="140" r="10" fill="#ff32af" opacity=".3" class="light"/><circle cx="511" cy="140" r="4" fill="#F2F8FF" />
+</svg>

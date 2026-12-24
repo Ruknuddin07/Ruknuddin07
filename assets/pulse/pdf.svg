@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 202" width="600" height="202" role="img">
+<title>PDF SEARCH · DOCUMENT SEARCH</title>
+<style>
+text{font-family:Consolas,'Liberation Mono',monospace}
+.title{font-family:Arial,Helvetica,sans-serif;font-weight:900;font-style:italic;letter-spacing:-1px}
+.tag{letter-spacing:2px;font-weight:700}
+@keyframes light{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes crawl{to{stroke-dashoffset:-120}}
+@media (prefers-reduced-motion:no-preference){
+.light{animation:light 3s ease-in-out infinite}
+.crawl{animation:crawl 6s linear infinite}
+.scan{animation:scan 5s ease-in-out infinite alternate}@keyframes scan{from{transform:translateY(-45px)}to{transform:translateY(66px)}}
+}
+</style>
+<defs>
+<pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#06f3ea" opacity=".1"/></pattern>
+<radialGradient id="haze" cx="80%" cy="42%" r="70%"><stop stop-color="#06f3ea" stop-opacity=".13"/><stop offset="1" stop-color="#06f3ea" stop-opacity="0"/></radialGradient>
+<pattern id="stripe" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><rect width="4" height="12" fill="#06f3ea" opacity=".6"/></pattern>
+</defs>
+<path d="M0 0H578L600 22V202H22L0 180Z" fill="#050911"/>
+<rect x="12" y="12" width="576" height="178" fill="url(#haze)"/>
+<rect x="12" y="12" width="576" height="178" fill="url(#grid)"/>
+<path d="M1 28V1H577L599 23V201H23L1 179Z" stroke="#06f3ea" stroke-opacity=".45" stroke-width="2" fill="none"/>
+<text x="28" y="45" font-size="21" fill="#06f3ea" class="tag" >04 / DOCUMENT SEARCH</text><text x="26" y="112" font-size="46" fill="#F2F8FF" class="title" >PDF SEARCH</text><path d="M30 163H54M43 152L54 163L43 174" stroke="#06f3ea" stroke-width="3" fill="none" /><text x="70" y="171" font-size="23" fill="#06f3ea" class="tag" >OPEN DEMO</text><rect x="296" y="153" width="55" height="19" fill="url(#stripe)" /><path d="M424 29H500L533 62V167H424Z M500 29V62H533" stroke="#06f3ea" stroke-width="3" fill="none" /><path d="M441 56H478M441 81H511M441 99H487M441 117H506M441 135H495" stroke="#F2F8FF" stroke-width="4" fill="none" /><rect x="434" y="88" width="76" height="20" fill="#06f3ea" opacity=".4"/><g class="scan"><rect x="404" y="76" width="149" height="16" fill="#06f3ea" opacity=".15"/><path d="M404 91H553" stroke="#06f3ea" stroke-width="4" fill="none" /></g>
+</svg>

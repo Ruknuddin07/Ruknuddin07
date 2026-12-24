@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 222" width="1160" height="222" role="img">
+<title>Roadbook · A three-day booking, a rejected overlap and an accepted booking on the return date.</title>
+<style>
+text{font-family:Consolas,'Liberation Mono',monospace}
+.title{font-family:Arial,Helvetica,sans-serif;font-weight:900;font-style:italic;letter-spacing:-1px}
+.tag{letter-spacing:2px;font-weight:700}
+@keyframes light{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes crawl{to{stroke-dashoffset:-120}}
+@media (prefers-reduced-motion:no-preference){
+.light{animation:light 3s ease-in-out infinite}
+.crawl{animation:crawl 6s linear infinite}
+
+}
+</style>
+<defs>
+<pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#ff32af" opacity=".1"/></pattern>
+<radialGradient id="haze" cx="80%" cy="42%" r="70%"><stop stop-color="#ff32af" stop-opacity=".13"/><stop offset="1" stop-color="#ff32af" stop-opacity="0"/></radialGradient>
+<pattern id="stripe" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><rect width="4" height="12" fill="#ff32af" opacity=".6"/></pattern>
+</defs>
+<path d="M0 0H1138L1160 22V222H22L0 200Z" fill="#050911"/>
+<rect x="12" y="12" width="1136" height="198" fill="url(#haze)"/>
+<rect x="12" y="12" width="1136" height="198" fill="url(#grid)"/>
+<path d="M1 28V1H1137L1159 23V221H23L1 199Z" stroke="#ff32af" stroke-opacity=".45" stroke-width="2" fill="none"/>
+<text x="32" y="46" font-size="37" fill="#ff32af" class="title" >ROADBOOK</text><text x="33" y="81" font-size="22" fill="#9caec7" class="tag" >BENGALURU</text><text x="29" y="149" font-size="68" fill="#F2F8FF" class="title" >03</text><text x="143" y="145" font-size="27" fill="#F2F8FF" class="tag" >DAYS</text><text x="33" y="193" font-size="22" fill="#ff32af" class="" >CLASSIC 350</text><path d="M352 23V198" stroke="#4e2746" stroke-width="2" fill="none" /><text x="436" y="41" font-size="23" fill="#9caec7" class="" text-anchor="middle">D0</text><path d="M380 53v144" stroke="#ff32af" stroke-width="1" fill="none" opacity=".28"/><text x="549" y="41" font-size="23" fill="#9caec7" class="" text-anchor="middle">D1</text><path d="M493 53v144" stroke="#ff32af" stroke-width="1" fill="none" opacity=".28"/><text x="662" y="41" font-size="23" fill="#9caec7" class="" text-anchor="middle">D2</text><path d="M606 53v144" stroke="#ff32af" stroke-width="1" fill="none" opacity=".28"/><text x="775" y="41" font-size="23" fill="#9caec7" class="" text-anchor="middle">D3</text><path d="M719 53v144" stroke="#ff32af" stroke-width="1" fill="none" opacity=".28"/><text x="888" y="41" font-size="23" fill="#9caec7" class="" text-anchor="middle">D4</text><path d="M832 53v144" stroke="#ff32af" stroke-width="1" fill="none" opacity=".28"/><rect x="495" y="57" width="335" height="37" fill="#06f3ea" rx="5"/><text x="520" y="83" font-size="22" fill="#050911" class="tag" >A  /  RESERVED</text><text x="974" y="84" font-size="22" fill="#06f3ea" class="tag" >BOOKED</text><rect x="382" y="109" width="221" height="37" fill="#511437" rx="5" stroke="#ff32af" stroke-width="2"/><rect x="495" y="110" width="106" height="35" fill="url(#stripe)" /><text x="400" y="135" font-size="23" fill="#F2F8FF" class="tag" >B</text><path d="M535 116l23 23m0-23-23 23" stroke="#F2F8FF" stroke-width="4" fill="none" /><path d="M616 128H946" stroke="#ff32af" stroke-width="2" fill="none" stroke-dasharray="5 10" class="crawl"/><text x="974" y="136" font-size="22" fill="#ff32af" class="tag" >CONFLICT</text><rect x="834" y="161" width="108" height="37" fill="#62ffc0" rx="5"/><text x="851" y="188" font-size="23" fill="#050911" class="tag" >B</text><path d="M891 180l8 8 17-19" stroke="#050911" stroke-width="4" fill="none" /><text x="974" y="188" font-size="22" fill="#62ffc0" class="tag" >ACCEPTED</text><path d="M832 45V155" stroke="#ffce60" stroke-width="2" fill="none" stroke-dasharray="5 5"/><path d="M823 48l9 10 9-10" stroke="#ffce60" stroke-width="3" fill="none" />
+</svg>

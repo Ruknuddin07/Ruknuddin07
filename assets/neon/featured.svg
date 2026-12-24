@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" width="1200" height="84" role="img">
+<title>FEATURED PROJECTS</title>
+<style>@keyframes trace{from{stroke-dashoffset:180}to{stroke-dashoffset:-1020}}@media(prefers-reduced-motion:no-preference){.trace{animation:trace 8s linear infinite}}</style>
+<path fill="#050911" d="M0 0H1177L1200 23V84H0Z"/>
+<path stroke="#03efde" stroke-width="7" d="M4 16V68"/>
+<text x="29" y="54" font-family="monospace" font-size="30" fill="#17fff0">01</text>
+<path d="M96 24 81 60" stroke="#f62ea5" stroke-width="5"/>
+<text x="119" y="55" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-weight="bold" font-size="34" letter-spacing="1.4" fill="#f6fbff">FEATURED PROJECTS</text>
+<g stroke-width="2" fill="none">
+<path d="M567 45H817L840 22H1101L1124 45H1176" stroke="#0c646d"/>
+<path class="trace" d="M567 45H817L840 22H1101L1124 45H1176" stroke="#13fff6" stroke-dasharray="88 1200"/>
+<path d="M622 56H825L847 34H980" stroke="#992768"/>
+</g>
+<circle cx="1176" cy="45" r="5" fill="#1effec"/><circle cx="980" cy="34" r="4" fill="#ff30ae"/>
+</svg>

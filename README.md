@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/khuzaimah-ruknuddin-0968512a4"><img src="assets/neon/connect.svg" width="32%" alt="Connect on LinkedIn"></a>
   <a href="mailto:krgraphics07@gmail.com"><img src="assets/pulse/email.svg" width="32%" alt="Email Khuzaima"></a>
-  <a href="https://github.com/Ruknuddin07?tab=repositories"><img src="assets/neon/browse.svg" width="32%" alt="All repositories"></a>
+  <a href="https://portfolio-puce-psi-16.vercel.app/"><img src="assets/pulse/portfolio.svg" width="32%" alt="Visit my portfolio"></a>
 </p>
 
 <p align="center"><img src="assets/pulse/signal.svg" width="100%" alt="Open to internships in Bengaluru or remotely"></p>
@@ -105,4 +105,4 @@ For **[BLACKOUT](https://github.com/Ruknuddin07/BLACKOUT-NOVA)**, I helped plan 
 
 <p align="center"><img src="assets/pulse/stack.svg" width="100%" alt="Python, JavaScript, SQL, HTML, CSS, OpenCV, NumPy, scikit-learn, PyMuPDF, Flask, SQLAlchemy, SQLite, Git, GitHub, VS Code and Canva"></p>
 
-**[krgraphics07@gmail.com](mailto:krgraphics07@gmail.com)** · [LinkedIn](https://www.linkedin.com/in/khuzaimah-ruknuddin-0968512a4) · [Activity](https://github.com/Ruknuddin07#js-contribution-activity-description)
+**[krgraphics07@gmail.com](mailto:krgraphics07@gmail.com)** · [LinkedIn](https://www.linkedin.com/in/khuzaimah-ruknuddin-0968512a4) · [Repositories](https://github.com/Ruknuddin07?tab=repositories) · [Activity](https://github.com/Ruknuddin07#js-contribution-activity-description)

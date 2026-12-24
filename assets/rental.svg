@@ -1,3 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="590" height="294" viewBox="0 0 590 294" font-family="Arial, Helvetica, sans-serif">
-<rect width="590" height="294" rx="20" fill="#ffbb94"/><g fill="#112246"><text x="39" y="51" font-family="monospace" font-size="20" letter-spacing="2">03  /  FLASK + SQLITE</text><text x="36" y="111" font-size="51" letter-spacing="-1.5" font-weight="bold">Car &amp; bike rental</text><g transform="translate(43 146)"><path d="M0 24h502" stroke="#112246" opacity=".4" stroke-width="3"/><g fill="#13213f"><circle cx="16" cy="24" r="15"/><circle cx="228" cy="24" r="15"/><circle cx="449" cy="24" r="15"/></g><path d="M10 24l5 5 9-11m198 6 5 5 9-11m207 6 5 5 9-11" stroke="#fff4db" fill="none" stroke-width="3"/><g font-size="23" font-family="monospace"><text y="86">LIST</text><text x="197" y="86">RENT</text><text x="408" y="86">RETURN</text></g></g></g><g transform="translate(526 32)" color="#112246"><path d="M0 23L23 0M2 0H23V21" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></g>
+<rect width="590" height="294" rx="20" fill="#ffda77"/><g fill="#112246"><text x="39" y="51" font-family="monospace" font-size="20" letter-spacing="2">03  /  FLASK + SQLITE</text><text x="36" y="111" font-size="51" letter-spacing="-1.5" font-weight="bold">Roadbook</text>
+<text x="308" y="108" font-size="26">Car &amp; bike rental</text>
+<g transform="translate(43 137)">
+  <rect width="500" height="119" rx="12" fill="#fffaf0"/>
+  <g transform="translate(22 32)" stroke="#112246" fill="none" stroke-width="4" stroke-linecap="round">
+    <rect width="54" height="50" rx="8" y="4" fill="#ffda77"/>
+    <path d="M1 20h52M14 0v10M40 0v10M18 36l7 7 13-14"/>
+  </g>
+  <text x="98" y="51" font-size="28" font-weight="bold">Classic 350</text>
+  <text x="98" y="85" font-size="23" fill="#47536b">3 days in Bengaluru</text>
+  <path d="M326 12V107" stroke="#c4bda9" stroke-dasharray="6 6" stroke-width="2"/>
+  <text x="414" y="46" font-family="monospace" text-anchor="middle" font-size="19" letter-spacing="2" fill="#23604f">PAID</text>
+  <text x="414" y="86" text-anchor="middle" font-size="34" font-weight="bold">&#8377;2,550</text>
+</g></g>
+<g transform="translate(526 32)" color="#112246"><path d="M0 23L23 0M2 0H23V21" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></g>
 </svg>

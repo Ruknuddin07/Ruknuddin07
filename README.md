@@ -23,11 +23,15 @@ I’m currently building my skills in `Python`, machine learning and backend dev
 
 <p align="center">
   <a href="https://github.com/Ruknuddin07/ai-pdf-document-assistant"><img src="assets/pdf.svg" width="49%" alt="PDF search with page references"></a>
-  <a href="https://github.com/Ruknuddin07/car-bike-rental"><img src="assets/rental.svg" width="49%" alt="Car and bike rental with Flask and SQLite"></a>
+  <a href="https://ruknuddin07.github.io/car-bike-rental/"><img src="assets/rental.svg" width="49%" alt="Open Roadbook, a car and bike rental demo built with Flask and SQLite"></a>
 </p>
 
 - **[PDF search](https://github.com/Ruknuddin07/ai-pdf-document-assistant)** returns a matching passage and page number so you can check the original. Try asking how long an equipment loan lasts.
-- **[Car and bike rental](https://github.com/Ruknuddin07/car-bike-rental)** lets one account list a vehicle and another rent and return it. The tests cover competing renters and attempts to remove an active listing.
+- **[Roadbook · Car and bike rental](https://github.com/Ruknuddin07/car-bike-rental)** lets you book a ride in five Karnataka cities, track trips on a dashboard and download receipts. I used a unique key for each vehicle, city and day in SQLite so two renters can’t reserve the same dates in the Flask app.
+
+  [Try the demo](https://ruknuddin07.github.io/car-bike-rental/) · [Dashboard](https://ruknuddin07.github.io/car-bike-rental/#dashboard) · [Payment history](https://ruknuddin07.github.io/car-bike-rental/#payments) · [Source code](https://github.com/Ruknuddin07/car-bike-rental)
+
+  *The demo saves trips in your browser and simulates payments and refunds.*
 
 <a href="https://ruknuddin07.github.io/BLACKOUT-NOVA/"><img src="assets/blackout.svg" width="100%" alt="Play BLACKOUT · The Final Protocol"></a>
 

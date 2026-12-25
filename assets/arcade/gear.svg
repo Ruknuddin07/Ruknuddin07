@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="86" viewBox="0 0 1160 86" role="img">
+<title>MY TOOLKIT</title>
+<style>
+text{font-family:Consolas,'Liberation Mono',monospace;font-weight:bold}
+.t{font-family:Arial,Helvetica,sans-serif;font-weight:900;font-style:italic;letter-spacing:-1.5px}
+@keyframes scan{0%,100%{transform:translateY(-58px);opacity:0}12%,80%{opacity:.9}89%{transform:translateY(58px);opacity:0}}
+@keyframes circuit{to{stroke-dashoffset:-370}}
+@keyframes shift{0%,100%{opacity:.25}50%{opacity:1}}
+@media (prefers-reduced-motion:no-preference){.scan{animation:scan 4s ease-in-out infinite}.chip{animation:circuit 5s linear infinite}.pulse{animation:shift 3s ease-in-out infinite}}
+</style>
+<path fill="#060917" d="M0 0H1138L1160 22V86H0Z"/>
+<path d="M0 0H123L91 86H0Z" fill="#b595ff"/>
+<text x="21" y="59" fill="#060917" font-size="48" class="t">03</text>
+<text x="138" y="61" fill="#f4f9ff" class="t" font-size="50">MY TOOLKIT</text>
+<g fill="#b595ff"><path d="M951 26h6l-16 31h-6Z" opacity="0.3"/><path d="M962 26h6l-16 31h-6Z" opacity="0.36"/><path d="M973 26h6l-16 31h-6Z" opacity="0.42"/><path d="M984 26h6l-16 31h-6Z" opacity="0.48"/><path d="M995 26h6l-16 31h-6Z" opacity="0.54"/><path d="M1006 26h6l-16 31h-6Z" opacity="0.6"/><path d="M1017 26h6l-16 31h-6Z" opacity="0.6599999999999999"/><path d="M1028 26h6l-16 31h-6Z" opacity="0.72"/><path d="M1039 26h6l-16 31h-6Z" opacity="0.78"/><path d="M1050 26h6l-16 31h-6Z" opacity="0.8400000000000001"/><path d="M1061 26h6l-16 31h-6Z" opacity="0.8999999999999999"/><path d="M1072 26h6l-16 31h-6Z" opacity="0.96"/></g>
+<g transform="translate(1100 28) scale(.38) skewX(-12)" fill="#b595ff" fill-rule="evenodd"><path transform="translate(0)" d="M0 0H16V28H23L43 0H62L35 35L62 72H42L22 44H16V72H0Z"/><path transform="translate(66)" d="M0 0H48L60 12V35L48 47H44L62 72H43L25 47H16V72H0ZM16 15V32H41L44 29V18L41 15Z"/></g>
+<path d="M107 83H683l21-22H917" fill="none" stroke="#b595ff" stroke-width="3" opacity=".35"/>
+<path d="M107 83H683l21-22H917" fill="none" stroke="#b595ff" stroke-width="3" class="chip" stroke-dasharray="68 302"/>
+</svg>

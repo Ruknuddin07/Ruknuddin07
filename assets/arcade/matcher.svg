@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="572" height="192" viewBox="0 0 572 192" role="img">
+<title>Job matcher</title>
+<style>
+text{font-family:Consolas,'Liberation Mono',monospace;font-weight:bold}
+.t{font-family:Arial,Helvetica,sans-serif;font-weight:900;font-style:italic;letter-spacing:-1.5px}
+@keyframes scan{0%,100%{transform:translateY(-58px);opacity:0}12%,80%{opacity:.9}89%{transform:translateY(58px);opacity:0}}
+@keyframes circuit{to{stroke-dashoffset:-370}}
+@keyframes shift{0%,100%{opacity:.25}50%{opacity:1}}
+@media (prefers-reduced-motion:no-preference){.scan{animation:scan 4s ease-in-out infinite}.chip{animation:circuit 5s linear infinite}.pulse{animation:shift 3s ease-in-out infinite}}
+</style>
+<defs>
+<radialGradient id="h" cx=".83" cy=".55" r=".55"><stop stop-color="#13f7ec" stop-opacity=".21"/><stop offset="1" stop-color="#060917" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 0H18V18" stroke="#13f7ec" stroke-opacity=".22" fill="none"/></pattern></defs>
+<path fill="#060917" d="M0 0H548L572 24V192H0Z"/>
+<rect width="572" height="192" fill="url(#h)"/><path d="M390 0H548L572 24V192H306Z" fill="url(#grid)"/>
+<path d="M0 2H174L189 17H326M0 191H572" stroke="#13f7ec" stroke-width="3" fill="none"/>
+<text x="25" y="61" fill="#13f7ec" font-size="23" letter-spacing="1">TEXT MATCHING</text>
+<text x="23" y="116" fill="white" class="t" font-size="46" textLength="297" lengthAdjust="spacingAndGlyphs">Job matcher</text>
+<text x="26" y="165" fill="#13f7ec" font-size="25">04 // OPEN DEMO</text>
+<path d="M254 165l17-17m-16 0h16v16" stroke="#13f7ec" stroke-width="4" fill="none"/>
+<g transform="translate(458 97)" color="#13f7ec" fill="none" stroke="currentColor" stroke-width="4">
+<path opacity=".5" d="M-87-52V-70H-69M69-70H87V-52M87 52V70H69M-69 70H-87V52" class="pulse"/>
+<path d="M-66-43H-4V42H-66ZM6-27L23-44H65V42H6ZM6-27H23V-44"/>
+<path d="M-53-26H-16M-53-9H-26M-53 8H-32M-53 25H-13M22 2L33 14 53-12"/>
+<path d="M-20 0H11" stroke-dasharray="4 4"/><path d="M-85 0H85" stroke-width="2" class="scan" opacity=".55"/></g>
+</svg>

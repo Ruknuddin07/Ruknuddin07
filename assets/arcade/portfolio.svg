@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="90" viewBox="0 0 380 90" role="img">
+<title>Portfolio</title>
+<style>
+text{font-family:Consolas,'Liberation Mono',monospace;font-weight:bold}
+.t{font-family:Arial,Helvetica,sans-serif;font-weight:900;font-style:italic;letter-spacing:-1.5px}
+@keyframes scan{0%,100%{transform:translateY(-58px);opacity:0}12%,80%{opacity:.9}89%{transform:translateY(58px);opacity:0}}
+@keyframes circuit{to{stroke-dashoffset:-370}}
+@keyframes shift{0%,100%{opacity:.25}50%{opacity:1}}
+@media (prefers-reduced-motion:no-preference){.scan{animation:scan 4s ease-in-out infinite}.chip{animation:circuit 5s linear infinite}.pulse{animation:shift 3s ease-in-out infinite}}
+</style>
+<path d="M0 0H357L380 23V90H17L0 73Z" fill="#13f7ec"/>
+<g fill="none" stroke="#060917" stroke-width="4" transform="translate(46 45)"><circle cx="0" cy="0" r="22"/><ellipse rx="10" ry="22"/><path d="M-22 0H22M-19 -11h38M-19 11h38"/></g>
+<path d="M85 4V86" stroke="#060917" stroke-width="2" stroke-dasharray="5 5" opacity=".5"/>
+<text x="103" y="60" font-size="42" textLength="193" lengthAdjust="spacingAndGlyphs" class="t" fill="#060917">Portfolio</text>
+<path d="M321 59l28-28m-26 0h26v26" fill="none" stroke="#060917" stroke-width="5"/>
+<path d="M22 86H370" stroke="#060917" stroke-width="4" class="chip" stroke-dasharray="42 328"/>
+</svg>

@@ -1,101 +1,101 @@
-<p align="center"><img src="assets/neon/identity.jpg" width="100%" alt="Khuzaima Ruknuddin | AI, machine learning and software development"></p>
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/khuzaimah-ruknuddin-0968512a4"><img src="assets/neon/connect.svg" width="32%" alt="Connect on LinkedIn"></a>
-  <a href="mailto:krgraphics07@gmail.com"><img src="assets/pulse/email.svg" width="32%" alt="Email Khuzaima"></a>
-  <a href="https://portfolio-puce-psi-16.vercel.app/"><img src="assets/pulse/portfolio.svg" width="32%" alt="Visit my portfolio"></a>
+  <a href="https://portfolio-puce-psi-16.vercel.app/"><img src="assets/arcade/identity.jpg" width="100%" alt="Khuzaima Ruknuddin | Computer vision and web development | Open to internships"></a>
 </p>
 
-<p align="center"><img src="assets/pulse/signal.svg" width="100%" alt="Open to internships in Bengaluru or remotely"></p>
+<p align="center">
+  <a href="https://portfolio-puce-psi-16.vercel.app/"><img src="assets/arcade/portfolio.svg" width="32%" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/khuzaimah-ruknuddin-0968512a4"><img src="assets/arcade/linkedin.svg" width="32%" alt="LinkedIn"></a>
+  <a href="mailto:krgraphics07@gmail.com"><img src="assets/arcade/mail.svg" width="32%" alt="Email me"></a>
+</p>
 
-I’m **Khuzaima Ruknuddin**, a final-year Computer Science student specialising in AI and Machine Learning at **Anjuman Institute of Technology and Management, Bhatkal**. I graduate in 2027.
+I’m **Khuzaima Ruknuddin**. I build computer vision tools and web apps. Two questions have kept me busy lately. How do you count a car that reverses over the same line? What happens when two people book the same bike?
 
-I build computer vision tools and web apps, mostly in Python and JavaScript. I also design posters for college events. I’m looking for an internship in **backend development or applied AI**.
+I’m in my final year of Computer Science (AI & ML) at **Anjuman Institute of Technology and Management, Bhatkal**. I graduate in 2027 and I’m looking for a **backend or applied AI internship** in Bengaluru or remotely.
 
-<img src="assets/neon/featured.svg" width="100%" alt="01 / Featured projects">
+<h2><img src="assets/arcade/focus.svg" width="100%" alt="Featured builds"></h2>
 
 <p align="center">
-  <a href="https://ruknuddin07.github.io/intelligent-traffic-monitoring/"><img src="assets/neon/flowlens.jpg" width="49%" alt="Launch FlowLens"></a>
-  <a href="https://ruknuddin07.github.io/car-bike-rental/"><img src="assets/neon/roadbook.jpg" width="49%" alt="Launch Roadbook"></a>
+  <a href="https://ruknuddin07.github.io/intelligent-traffic-monitoring/"><img src="assets/neon/flowlens.jpg" width="49%" alt="Open FlowLens traffic monitor"></a>
+  <a href="https://ruknuddin07.github.io/car-bike-rental/"><img src="assets/neon/roadbook.jpg" width="49%" alt="Open Roadbook rental demo"></a>
 </p>
 
 ### [FlowLens](https://github.com/Ruknuddin07/intelligent-traffic-monitoring) · Traffic monitoring
 
-A vehicle crosses the line and backs up. In this [test](https://github.com/Ruknuddin07/intelligent-traffic-monitoring/blob/main/test_monitor.cjs#L17-L21), I want to count it **once**. The yellow dot marks the crossing.
+**One car, eight positions, one count.** I give the counting line a little room on either side so a shaky detection won’t trigger it. Once a car crosses, I remember its track ID, even if it reverses.
 
-<a href="https://ruknuddin07.github.io/intelligent-traffic-monitoring/"><img src="assets/pulse/crossings.svg" width="100%" alt="FlowLens test. Eight positions, one crossing at sample seven. Open the monitor."></a>
+<p align="center">
+  <a href="https://ruknuddin07.github.io/intelligent-traffic-monitoring/"><img src="assets/pulse/crossings.svg" width="100%" alt="The seventh position clears the band. The eighth reverses direction and the total stays at one."></a>
+</p>
 
-[Live monitor](https://ruknuddin07.github.io/intelligent-traffic-monitoring/) · [Analytics](https://ruknuddin07.github.io/intelligent-traffic-monitoring/#analytics) · [Tracker](https://github.com/Ruknuddin07/intelligent-traffic-monitoring/blob/main/docs/engine.js#L4-L44) · [OpenCV](https://github.com/Ruknuddin07/intelligent-traffic-monitoring/blob/main/app.py)
+[Run the monitor](https://ruknuddin07.github.io/intelligent-traffic-monitoring/) · [Analytics](https://ruknuddin07.github.io/intelligent-traffic-monitoring/#analytics) · [Tracking logic](https://github.com/Ruknuddin07/intelligent-traffic-monitoring/blob/main/docs/engine.js#L4-L44) · [OpenCV code](https://github.com/Ruknuddin07/intelligent-traffic-monitoring/blob/main/app.py)
 
 <details>
-<summary><strong>Why the seventh dot counts</strong></summary>
+<summary><strong>Replay the test frame by frame</strong></summary>
 
-The [test](https://github.com/Ruknuddin07/intelligent-traffic-monitoring/blob/main/test_monitor.cjs#L17-L21) feeds the tracker a position every 80 milliseconds. In image coordinates, larger numbers are lower down.
+The [test](https://github.com/Ruknuddin07/intelligent-traffic-monitoring/blob/main/test_monitor.cjs#L17-L21) moves one track every 80 milliseconds. In the image, larger values are farther down the screen.
 
-| Sample | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Vertical position | 80 | 89 | 92 | 91 | 86 | 90 | **95** | 85 |
+| Sample | Position | What the tracker sees |
+| --- | --- | --- |
+| 1 | 80 | Starts above the line |
+| 2–4 | 89, 92, 91 | Inside the buffer from 87 to 93 |
+| 5–6 | 86, 90 | Moves up and returns to the buffer |
+| **7** | **95** | Clears the buffer and counts once |
+| 8 | 85 | Reverses with the same track ID |
 
-The line is at 90. Positions from 87 through 93 are inside the shaded band. Sample seven clears the band, so I mark that track ID as counted. Sample eight comes back up with the same ID. The total stays at one.
-
-To see two tracks, choose **Change source → Run test clip**. You should get one crossing in each direction. The browser version detects motion, so a moving shadow can still fool it.
+In the [browser demo](https://ruknuddin07.github.io/intelligent-traffic-monitoring/), choose **Change source → Run test clip** to see two tracks cross in opposite directions. The demo detects motion, so a moving shadow can still fool it.
 
 </details>
 
 ### [Roadbook](https://github.com/Ruknuddin07/car-bike-rental) · Car and bike rentals
 
-If I book a bike for three days, someone else should be able to pick it up on my return date. A day earlier and we’ve got a problem.
+**Can the next rider pick up the bike on my return date?** Yes. I reserve each day up to the return date in SQLite. If two bookings overlap by even one day, the second booking rolls back.
 
-<a href="https://ruknuddin07.github.io/car-bike-rental/"><img src="assets/pulse/slots.svg" width="100%" alt="Bengaluru booking test. Renter A reserves three days. Renter B can book on the return date, but overlapping dates are rejected."></a>
+<p align="center">
+  <a href="https://ruknuddin07.github.io/car-bike-rental/"><img src="assets/pulse/slots.svg" width="100%" alt="A three-day booking blocks overlapping dates and leaves the return date available to the next rider."></a>
+</p>
 
-[Book a ride](https://ruknuddin07.github.io/car-bike-rental/) · [Dashboard](https://ruknuddin07.github.io/car-bike-rental/#dashboard) · [Payments](https://ruknuddin07.github.io/car-bike-rental/#payments) · [Code](https://github.com/Ruknuddin07/car-bike-rental/blob/main/reservations.py#L93-L108)
+[Rent a vehicle](https://ruknuddin07.github.io/car-bike-rental/) · [Dashboard](https://ruknuddin07.github.io/car-bike-rental/#dashboard) · [Payment history](https://ruknuddin07.github.io/car-bike-rental/#payments) · [Reservation code](https://github.com/Ruknuddin07/car-bike-rental/blob/main/reservations.py#L93-L108)
 
 <details>
-<summary><strong>What I check with two renter accounts</strong></summary>
+<summary><strong>Try a refund or inspect the two-account test</strong></summary>
 
-In the Flask app, I reserve a row in SQLite for each rental day. The city, vehicle and date together have to be unique. If even one day is taken, the entire booking rolls back.
+In the [demo](https://ruknuddin07.github.io/car-bike-rental/), book the Classic 350 for three days and cancel before pickup. The payment and refund both stay in the history, and the balance returns to ₹0. The demo runs in your browser and simulates payments.
 
-The [booking test](https://github.com/Ruknuddin07/car-bike-rental/blob/main/test_reservations.py#L50-L63) starts with a three-day rental in Bengaluru. Here’s what happens when the second renter tries the same bike.
+In the Flask app, the combination of city, vehicle and date must be unique. I use [two renter accounts](https://github.com/Ruknuddin07/car-bike-rental/blob/main/test_reservations.py#L50-L63) to check what happens when the second person tries to book the same bike in Bengaluru.
 
-| Second request | Result |
+| Second renter’s request | Result |
 | --- | --- |
-| Overlap by one day | Rejected. No partial booking. |
-| Pick up on the first renter’s return date | Accepted. |
-| Cancel the first renter’s booking | Rejected. Only the owner can cancel. |
-| Book the original dates after the owner cancels | Accepted. |
-
-The public demo runs in one browser and simulates payments. Try renting the Classic 350 for three days, then cancel before pickup. The payment and refund both stay in the history, and the balance goes back to ₹0.
+| Overlap by a day | Rejected with no partial booking |
+| Pick up on the return date | Accepted |
+| Cancel the first renter’s booking | Rejected |
+| Book the original dates after the first renter cancels | Accepted |
 
 </details>
 
-<img src="assets/neon/lab.svg" width="100%" alt="02 / More projects">
+<h2><img src="assets/arcade/more.svg" width="100%" alt="More projects"></h2>
 
 <p align="center">
-  <a href="https://ruknuddin07.github.io/BLACKOUT-NOVA/"><img src="assets/pulse/blackout.svg" width="49%" alt="BLACKOUT · Open demo"></a>
-  <a href="https://ruknuddin07.github.io/ai-resume-job-matcher/"><img src="assets/pulse/match.svg" width="49%" alt="Résumé matcher · Open demo"></a>
+  <a href="https://ruknuddin07.github.io/BLACKOUT-NOVA/"><img src="assets/arcade/blackout.svg" width="49%" alt="Play BLACKOUT"></a>
+  <a href="https://ruknuddin07.github.io/ai-resume-job-matcher/"><img src="assets/arcade/matcher.svg" width="49%" alt="Try the résumé and job matcher"></a>
 </p>
 
 <p align="center">
-  <a href="https://ruknuddin07.github.io/student-performance-prediction/"><img src="assets/pulse/scores.svg" width="49%" alt="Student scores · Open demo"></a>
-  <a href="https://ruknuddin07.github.io/fake-news-detection/"><img src="assets/pulse/news.svg" width="49%" alt="Headline classifier · Open demo"></a>
+  <a href="https://ruknuddin07.github.io/student-performance-prediction/"><img src="assets/arcade/scores.svg" width="49%" alt="Explore student score predictions"></a>
+  <a href="https://ruknuddin07.github.io/fake-news-detection/"><img src="assets/arcade/headlines.svg" width="49%" alt="Try the headline classifier"></a>
 </p>
 
-For **[BLACKOUT](https://github.com/Ruknuddin07/BLACKOUT-NOVA)**, I helped plan a campus mystery for 14 teams at NOVA. One clue was half a torn banknote. Teams had to find the person carrying the matching half.
+For **[BLACKOUT](https://github.com/Ruknuddin07/BLACKOUT-NOVA)**, I helped plan a campus mystery for 14 teams at NOVA. We gave the teams half a torn banknote. To finish, they had to find the person carrying the matching half.
 
-<details>
-<summary><strong>Open the source code and sample questions</strong></summary>
+- **[Résumé matcher](https://github.com/Ruknuddin07/ai-resume-job-matcher)** · See why [Data Intern ranks first](https://ruknuddin07.github.io/ai-resume-job-matcher/) for the sample résumé, then change a skill and compare the ranking.
+- **[Student scores](https://github.com/Ruknuddin07/student-performance-prediction)** · [Compare ridge regression with a simple average](https://ruknuddin07.github.io/student-performance-prediction/) on 60 synthetic examples held out for testing.
+- **[Headline classifier](https://github.com/Ruknuddin07/fake-news-detection)** · [Inspect the mistakes](https://ruknuddin07.github.io/fake-news-detection/) a logistic regression model makes on a small dataset. It learns wording patterns and can’t verify a news story.
 
-| Demo | A question to try | Code |
-| --- | --- | --- |
-| [Résumé matcher](https://ruknuddin07.github.io/ai-resume-job-matcher/) | Which skills did the matcher find in the sample résumé? | [Text matching](https://github.com/Ruknuddin07/ai-resume-job-matcher) |
-| [Student scores](https://ruknuddin07.github.io/student-performance-prediction/) | Does regression beat the average on this synthetic data? | [Model](https://github.com/Ruknuddin07/student-performance-prediction) |
-| [Headline classifier](https://ruknuddin07.github.io/fake-news-detection/) | Which examples did the classifier get wrong? | [Evaluation](https://github.com/Ruknuddin07/fake-news-detection) |
-| [BLACKOUT](https://ruknuddin07.github.io/BLACKOUT-NOVA/) | Can you repeat the five flashes on the first try? | [Game](https://github.com/Ruknuddin07/BLACKOUT-NOVA) |
+<h2><img src="assets/arcade/gear.svg" width="100%" alt="My toolkit"></h2>
 
-</details>
+<p align="center">
+  <img src="assets/pulse/stack.svg" width="100%" alt="Python, JavaScript, SQL, HTML, CSS, OpenCV, NumPy, scikit-learn, PyMuPDF, Flask, SQLAlchemy, SQLite, Git, GitHub, VS Code and Canva">
+</p>
 
-<img src="assets/neon/tools.svg" width="100%" alt="03 / Toolkit">
+Away from code, I design posters for college events. If you’re hiring an intern or want to talk about a project, [email me](mailto:krgraphics07@gmail.com).
 
-<p align="center"><img src="assets/pulse/stack.svg" width="100%" alt="Python, JavaScript, SQL, HTML, CSS, OpenCV, NumPy, scikit-learn, PyMuPDF, Flask, SQLAlchemy, SQLite, Git, GitHub, VS Code and Canva"></p>
-
-**[krgraphics07@gmail.com](mailto:krgraphics07@gmail.com)** · [LinkedIn](https://www.linkedin.com/in/khuzaimah-ruknuddin-0968512a4) · [Repositories](https://github.com/Ruknuddin07?tab=repositories) · [Activity](https://github.com/Ruknuddin07#js-contribution-activity-description)
+**[Portfolio](https://portfolio-puce-psi-16.vercel.app/)** · [LinkedIn](https://www.linkedin.com/in/khuzaimah-ruknuddin-0968512a4) · [All repositories](https://github.com/Ruknuddin07?tab=repositories) · [GitHub activity](https://github.com/Ruknuddin07#js-contribution-activity-description)

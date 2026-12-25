@@ -72,11 +72,6 @@ The public demo runs in one browser and simulates payments. Try renting the Clas
 
 <p align="center">
   <a href="https://ruknuddin07.github.io/BLACKOUT-NOVA/"><img src="assets/pulse/blackout.svg" width="49%" alt="BLACKOUT · Open demo"></a>
-  <a href="https://ruknuddin07.github.io/ai-pdf-document-assistant/"><img src="assets/pulse/pdf.svg" width="49%" alt="PDF search · Open demo"></a>
-</p>
-
-<p align="center">
-  <a href="https://ruknuddin07.github.io/movie-recommendation-system/"><img src="assets/pulse/movies.svg" width="49%" alt="Movie recommendations · Open demo"></a>
   <a href="https://ruknuddin07.github.io/ai-resume-job-matcher/"><img src="assets/pulse/match.svg" width="49%" alt="Résumé matcher · Open demo"></a>
 </p>
 
@@ -92,8 +87,6 @@ For **[BLACKOUT](https://github.com/Ruknuddin07/BLACKOUT-NOVA)**, I helped plan 
 
 | Demo | A question to try | Code |
 | --- | --- | --- |
-| [PDF search](https://ruknuddin07.github.io/ai-pdf-document-assistant/) | How long can I borrow lab equipment? Check the answer on page 2. | [PyMuPDF](https://github.com/Ruknuddin07/ai-pdf-document-assistant) |
-| [Movie recommendations](https://ruknuddin07.github.io/movie-recommendation-system/) | Why does *Station Echo* come up first for *Orbit Rescue*? | [Ranking](https://github.com/Ruknuddin07/movie-recommendation-system) |
 | [Résumé matcher](https://ruknuddin07.github.io/ai-resume-job-matcher/) | Which skills did the matcher find in the sample résumé? | [Text matching](https://github.com/Ruknuddin07/ai-resume-job-matcher) |
 | [Student scores](https://ruknuddin07.github.io/student-performance-prediction/) | Does regression beat the average on this synthetic data? | [Model](https://github.com/Ruknuddin07/student-performance-prediction) |
 | [Headline classifier](https://ruknuddin07.github.io/fake-news-detection/) | Which examples did the classifier get wrong? | [Evaluation](https://github.com/Ruknuddin07/fake-news-detection) |

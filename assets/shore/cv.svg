@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="94" viewBox="0 0 320 94" role="img">
+<title>Download CV</title>
+<style>text{font-family:"Segoe UI",Arial,Helvetica,sans-serif}.mono{font-family:Consolas,"Liberation Mono",monospace}@media(prefers-reduced-motion:no-preference){.wave{animation:amp 1.5s ease-in-out infinite alternate;transform-origin:center;transform-box:fill-box}@keyframes amp{from{transform:scaleY(.38)}to{transform:scaleY(1)}}}</style>
+<rect width="100%" height="100%" fill="#050712"/>
+<rect x="10" y="2" width="300" height="80" rx="14" fill="#0b0e1e" stroke="#505469" stroke-width="1.6"/><path d="M5 2h9l5 5v15H5ZM14 2v6h5M9 12h6m-6 4h5" transform="translate(33 26) scale(1.3)" fill="none" stroke="#f9faff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><text x="79" y="52" font-size="30" font-weight="700" fill="#f9faff">Download CV</text></svg>

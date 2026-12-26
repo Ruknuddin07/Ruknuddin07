@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="76" viewBox="0 0 250 76" role="img">
+<title>Email</title>
+<style>text{font-family:"Segoe UI",Arial,Helvetica,sans-serif}.mono{font-family:Consolas,"Liberation Mono",monospace}@media(prefers-reduced-motion:no-preference){.wave{animation:amp 1.5s ease-in-out infinite alternate;transform-origin:center;transform-box:fill-box}@keyframes amp{from{transform:scaleY(.38)}to{transform:scaleY(1)}}}</style>
+<rect width="100%" height="100%" fill="#050712"/>
+<path d="M4 4H20Q22 4 22 6V18Q22 20 20 20H4Q2 20 2 18V6Q2 4 4 4ZM2 6L12 13 22 6" transform="translate(27 27) scale(1.3)" fill="none" stroke="#cfd3e3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><text x="75" y="53" fill="#cfd3e3" font-weight="600" font-size="29">Email</text></svg>

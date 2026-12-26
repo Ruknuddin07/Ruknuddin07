@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="76" viewBox="0 0 250 76" role="img">
+<title>GitHub</title>
+<style>text{font-family:"Segoe UI",Arial,Helvetica,sans-serif}.mono{font-family:Consolas,"Liberation Mono",monospace}@media(prefers-reduced-motion:no-preference){.wave{animation:amp 1.5s ease-in-out infinite alternate;transform-origin:center;transform-box:fill-box}@keyframes amp{from{transform:scaleY(.38)}to{transform:scaleY(1)}}}</style>
+<rect width="100%" height="100%" fill="#050712"/>
+<path d="M9 22v-4.4c-3.4 1-4.6-1.5-5.5-2M15 22v-4.5c0-1-.3-1.5-1-2.2 4.5-.5 7-2.5 7-6.7a5 5 0 0 0-1.6-3.8c.3-1.1.3-2.2 0-3.2-1.8 0-3.3.7-4.4 1.5a14 14 0 0 0-6 0c-1-.8-2.6-1.5-4.4-1.5-.3 1-.3 2 0 3.2A5 5 0 0 0 3 8.6c0 4.2 2.5 6.2 7 6.7-.7.5-1 1.3-1 2.3" transform="translate(45 27) scale(1.3)" fill="none" stroke="#cfd3e3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><text x="93" y="53" fill="#cfd3e3" font-weight="600" font-size="29">GitHub</text></svg>

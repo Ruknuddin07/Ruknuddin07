@@ -1,8 +1,8 @@
-<a href="https://portfolio-puce-psi-16.vercel.app/"><img src="assets/runline/cover.jpg" alt="Khuzaima Ruknuddin · Computer vision and web development · Bhatkal, India · Open to internships" width="100%"></a>
+<a href="https://portfolio-studio-seven-ashy.vercel.app/"><img src="assets/runline/cover.jpg" alt="Khuzaima Ruknuddin · Computer vision and web development · Bhatkal, India · Open to internships" width="100%"></a>
 
 <p align="center">
-  <a href="https://portfolio-puce-psi-16.vercel.app/"><img src="assets/runline/portfolio.svg" alt="Visit my portfolio" width="24%"></a>
-  <a href="https://portfolio-puce-psi-16.vercel.app/cv.pdf"><img src="assets/runline/cv.svg" alt="View my CV" width="24%"></a>
+  <a href="https://portfolio-studio-seven-ashy.vercel.app/"><img src="assets/runline/portfolio.svg" alt="Visit my portfolio" width="24%"></a>
+  <a href="https://portfolio-studio-seven-ashy.vercel.app/cv.pdf"><img src="assets/runline/cv.svg" alt="View my CV" width="24%"></a>
   <a href="https://www.linkedin.com/in/khuzaimah-ruknuddin-0968512a4"><img src="assets/runline/social.svg" alt="LinkedIn" width="24%"></a>
   <a href="mailto:krgraphics07@gmail.com"><img src="assets/runline/email.svg" alt="Email Khuzaima" width="24%"></a>
 </p>
@@ -77,4 +77,4 @@ I [tested two accounts](https://github.com/Ruknuddin07/car-bike-rental/blob/main
 
 ---
 
-**Get in touch** &nbsp; [krgraphics07@gmail.com](mailto:krgraphics07@gmail.com) · [LinkedIn](https://www.linkedin.com/in/khuzaimah-ruknuddin-0968512a4) · [Portfolio](https://portfolio-puce-psi-16.vercel.app/) · [CV](https://portfolio-puce-psi-16.vercel.app/cv.pdf)
+**Get in touch** &nbsp; [krgraphics07@gmail.com](mailto:krgraphics07@gmail.com) · [LinkedIn](https://www.linkedin.com/in/khuzaimah-ruknuddin-0968512a4) · [Portfolio](https://portfolio-studio-seven-ashy.vercel.app/) · [CV](https://portfolio-studio-seven-ashy.vercel.app/cv.pdf)
